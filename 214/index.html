@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aposentado em Notícia | Edição 214 | Outubro e Novembro de 2026</title>
+<meta name="description" content="Jornal oficial da AAPIBR, Associação dos Aposentados, Pensionistas e Idosos de Bauru e Região. Edição 214, outubro e novembro de 2026.">
+<meta property="og:title" content="Aposentado em Notícia | Edição 214">
+<meta property="og:description" content="Termas Pacu é o próximo destino dos associados da AAPIBR. Leia a edição de outubro e novembro de 2026.">
+<meta property="og:image" content="img/termas.jpg">
+<meta name="theme-color" content="#2d4f63">
+<style>
+@font-face{font-family:"Literata";src:url(fonts/literata.woff2) format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Literata";src:url(fonts/literata-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Montserrat";src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
+:root{
+  --azul-escuro:#2d4f63;
+  --azul:#2a64a8;
+  --azul-claro:#7cc8ec;
+  --papel:#f4f1ea;
+  --tinta:#1d2429;
+  --cinza:#5b6670;
+  --linha:#d9d3c5;
+  --destaque:#e6f1f7;
+  --creme:#f7f2de;
+  --serif:"Literata","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"Montserrat","Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{font-size:19px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--serif);line-height:1.62}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--azul)}
+.jornal{max-width:680px;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 0 1px var(--linha)}
+
+/* barra de leitura */
+.barra{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  background:var(--azul-escuro);color:#fff;padding:.45rem .8rem;font-family:var(--sans);font-size:.72rem}
+.barra a{color:#fff;text-decoration:none;font-weight:600}
+.fonte{display:flex;gap:.35rem}
+.fonte button{font-family:var(--sans);font-weight:800;background:#fff;color:var(--azul-escuro);border:0;border-radius:6px;
+  min-width:44px;min-height:36px;font-size:.8rem;cursor:pointer}
+
+/* cabeçalho */
+.cabecalho img{width:100%}
+.edicao{font-family:var(--sans);font-size:.68rem;font-weight:600;color:#fff;background:#8c8c8c;padding:.4rem .9rem;letter-spacing:.02em}
+
+/* sumário */
+.sumario{padding:1rem 1.1rem 1.2rem;border-bottom:6px solid var(--papel)}
+.sumario h2{font-family:var(--sans);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);margin:0 0 .6rem}
+.sumario ol{list-style:none;margin:0;padding:0}
+.sumario li{border-top:1px solid var(--linha)}
+.sumario a{display:flex;gap:.7rem;align-items:baseline;padding:.6rem 0;text-decoration:none;color:var(--tinta);font-family:var(--sans);font-weight:600;font-size:.86rem;line-height:1.3}
+.sumario a span{color:var(--azul);font-weight:800;font-size:.7rem;min-width:5.6rem;text-transform:uppercase;letter-spacing:.06em}
+
+/* matérias */
+article,.bloco{padding:1.5rem 1.1rem 1.8rem;border-bottom:6px solid var(--papel)}
+.retranca{display:inline-block;font-family:var(--sans);font-weight:800;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;
+  color:#fff;background:var(--azul);padding:.25rem .55rem;border-radius:3px;margin-bottom:.7rem}
+h1,h2.titulo{font-family:var(--sans);font-weight:800;line-height:1.18;color:var(--azul-escuro);margin:0 0 .8rem}
+h1{font-size:1.6rem}
+h2.titulo{font-size:1.32rem}
+.linha-fina{font-style:italic;color:var(--cinza);margin:-.3rem 0 1rem;font-size:.95rem}
+figure{margin:0 -1.1rem 1.1rem}
+figure.inteira{margin-left:0;margin-right:0}
+figcaption{font-family:var(--sans);font-size:.62rem;color:var(--cinza);padding:.35rem 1.1rem 0}
+p{margin:0 0 .9rem}
+.capitular::first-letter{float:left;font-family:var(--sans);font-weight:800;color:var(--azul-escuro);font-size:3.3em;line-height:.85;margin:.08em .1em 0 0}
+
+.anote{background:var(--destaque);border-left:5px solid var(--azul-escuro);padding:.9rem 1rem;margin:1.1rem 0;border-radius:0 6px 6px 0}
+.anote h3{font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 .5rem;color:var(--azul-escuro)}
+.anote dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.3rem .8rem;font-size:.92rem}
+.anote dt{font-family:var(--sans);font-weight:800;font-size:.75rem;color:var(--azul-escuro);padding-top:.2rem}
+.anote dd{margin:0}
+.anote ul{margin:0;padding-left:1.1rem}
+
+.botao{display:flex;align-items:center;justify-content:center;gap:.5rem;font-family:var(--sans);font-weight:800;font-size:.9rem;
+  text-decoration:none;color:#fff;background:#1f8f4e;border-radius:10px;padding:.85rem 1rem;margin:.6rem 0;min-height:52px;text-align:center}
+.botao.tel{background:var(--azul-escuro)}
+.botoes{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.botoes .botao{margin:0;font-size:.8rem}
+
+/* presidente */
+.presidente{background:var(--creme)}
+.assinatura{display:flex;gap:.9rem;align-items:center;margin:0 0 1.1rem}
+.assinatura img{width:92px;height:92px;object-fit:cover;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.assinatura .nome{font-family:var(--sans);font-weight:800;color:var(--azul-escuro);font-size:.9rem;line-height:1.25}
+.assinatura .cargo{font-family:var(--sans);font-size:.7rem;color:var(--cinza)}
+.fecho{font-style:italic;font-weight:600}
+
+/* galeria */
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 -1.1rem 1.1rem}
+.galeria img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover}
+.galeria img.larga{grid-column:1 / -1;aspect-ratio:16/8}
+
+/* receita */
+.receita{background:var(--creme)}
+.receita h3{font-family:var(--sans);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--azul-escuro);margin:1rem 0 .4rem}
+.receita ul{padding-left:1.2rem;margin:0 0 .8rem}
+
+/* pagamentos */
+.consulta{display:grid;grid-template-columns:repeat(5,1fr);gap:.4rem;margin:.6rem 0 1rem}
+.consulta button{font-family:var(--sans);font-weight:800;font-size:1.1rem;min-height:52px;border:2px solid var(--azul-escuro);
+  background:#fff;color:var(--azul-escuro);border-radius:8px;cursor:pointer}
+.consulta button[aria-pressed="true"]{background:var(--azul-escuro);color:#fff}
+.resultado{min-height:3rem;background:var(--destaque);border-radius:8px;padding:.8rem 1rem;font-size:.95rem;margin-bottom:1.2rem}
+.resultado strong{font-family:var(--sans)}
+table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.8rem;margin:0 0 1.2rem}
+caption{text-align:left;font-weight:800;color:var(--azul-escuro);padding:.4rem 0;font-size:.78rem}
+th,td{border-bottom:1px solid var(--linha);padding:.5rem .4rem;text-align:center}
+th{background:var(--azul-escuro);color:#fff;font-weight:600}
+tbody tr:nth-child(even){background:#f7f7f4}
+
+/* benefícios */
+details{border:1px solid var(--linha);border-radius:8px;margin:.6rem 0;background:#fff}
+summary{font-family:var(--sans);font-weight:800;font-size:.86rem;color:var(--azul-escuro);padding:.9rem 1rem;cursor:pointer;min-height:52px}
+details[open] summary{border-bottom:1px solid var(--linha)}
+.det{padding:.4rem 1rem .9rem;font-size:.92rem}
+.busca{width:100%;font-size:1rem;padding:.8rem .9rem;border:2px solid var(--linha);border-radius:8px;font-family:var(--sans);margin:.3rem 0 .6rem}
+.convenios{list-style:none;padding:0;margin:0}
+.convenios li{padding:.6rem 0;border-bottom:1px solid var(--linha);font-size:.9rem;line-height:1.35}
+.convenios li b{display:block;font-family:var(--sans);font-size:.8rem;font-weight:600;margin-bottom:.2rem}
+.convenios a{display:inline-block;margin:.15rem .5rem .15rem 0;padding:.25rem .55rem;border:1px solid var(--azul);border-radius:6px;text-decoration:none;font-family:var(--sans);font-size:.8rem;font-weight:600}
+
+/* anúncios */
+.anuncio{padding:1.1rem 1.1rem 1.4rem;border-bottom:6px solid var(--papel);background:#fafafa}
+.anuncio .selo{font-family:var(--sans);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza);margin-bottom:.4rem}
+.anuncio img{border-radius:6px}
+
+.sorteio .fotos{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 0 1rem}
+.sorteio .fotos figure{margin:0}
+.sorteio .fotos figcaption{padding:.3rem 0 0;font-size:.62rem;font-weight:600}
+.ganhadores{font-family:var(--sans);font-weight:800;color:var(--azul-escuro);font-size:.9rem;line-height:1.4;margin:0 0 .9rem}
+
+.expediente{font-family:var(--sans);font-size:.66rem;line-height:1.55;color:var(--cinza);padding:1.4rem 1.1rem 2.4rem;background:#eef0f1}
+.expediente img{width:150px;margin-bottom:.8rem}
+.expediente p{margin:0 0 .6rem}
+.topo{display:block;text-align:center;font-family:var(--sans);font-weight:800;font-size:.75rem;padding:1rem;text-decoration:none}
+
+@media (min-width:700px){ body{padding:1rem 0} }
+/* computador */
+@media (min-width:1000px){
+  html{font-size:20px}
+  body{padding:1.2rem 0}
+  .jornal{max-width:1180px;border-radius:4px;overflow:visible}
+  .conteudo{display:grid;grid-template-columns:minmax(0,1fr) 330px}
+  .conteudo>*{grid-column:1}
+  .conteudo>article,.conteudo>.bloco,.conteudo>.anuncio{padding-left:3rem;padding-right:3rem}
+  .conteudo>article>*,.conteudo>.bloco>*{max-width:40rem}
+  .conteudo figure,.conteudo .galeria{margin-left:0;margin-right:0;max-width:none!important}
+  .conteudo figcaption{padding-left:0}
+  .sumario{grid-column:2;grid-row:1 / span 40;align-self:start;position:sticky;top:3.2rem;
+    border-left:1px solid var(--linha);border-bottom:0;padding:1.4rem 1.4rem}
+  .sumario a{flex-direction:column;gap:.15rem;font-size:.8rem}
+  .sumario a span{min-width:0;font-size:.62rem}
+  .anuncio{text-align:center}
+  .anuncio img{max-width:520px;margin:0 auto}
+  .anuncio .botao,.anuncio .botoes{max-width:520px;margin-left:auto;margin-right:auto}
+  .anuncio p{max-width:520px;margin-left:auto;margin-right:auto;text-align:left}
+  h1{font-size:2.1rem}
+  h2.titulo{font-size:1.6rem}
+  .botoes{max-width:32rem}
+  .botao{max-width:32rem}
+  .expediente{padding-left:3rem;padding-right:3rem;columns:2;column-gap:2.5rem}
+  .expediente img,.expediente .topo{column-span:all}
+}
+
+
+@media print{
+  @page{size:108mm 192mm;margin:0}
+  html{font-size:13px}
+  body{background:#fff}
+  .jornal{box-shadow:none;max-width:none}
+  .barra,.consulta,.resultado,.busca,.topo,.so-tela{display:none!important}
+  details{border:0}
+  details .det{display:block!important}
+  summary{padding:.4rem 0}
+  article,.bloco,.anuncio{break-before:page;border-bottom:0}
+  #termas{break-before:auto}
+  .botao,.botoes{display:none}
+  .anote,figure{break-inside:auto}
+  .sumario{border-bottom:0}
+  table,.assinatura,.convenios li,img{break-inside:avoid}
+  a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="jornal">
+
+<div class="barra">
+  <a href="#sumario">☰ Nesta edição</a>
+  <div class="fonte" aria-label="Tamanho da letra">
+    <button type="button" id="menor" aria-label="Diminuir letra">A−</button>
+    <button type="button" id="maior" aria-label="Aumentar letra">A+</button>
+  </div>
+</div>
+
+<header class="cabecalho" id="topo">
+  <img src="img/cabecalho.jpg" alt="Aposentado em Notícia, jornal da AAPIBR" width="1400" height="225">
+  <div class="edicao">Ano XXIX · Edição 214 · Outubro e Novembro de 2026</div>
+</header>
+
+<div class="conteudo">
+<!-- CAPA -->
+<article id="termas">
+  <span class="retranca">Excursão</span>
+  <h1>Termas Pacu é o próximo destino dos associados da AAPIBR</h1>
+  <figure>
+    <img src="img/termas.jpg" alt="Associadas da AAPIBR em uma piscina com cachoeira artificial" width="1200" height="681">
+    <figcaption>Foto: Marília Romão</figcaption>
+  </figure>
+
+  <div class="anote">
+    <h3>Anote</h3>
+    <dl>
+      <dt>Quando</dt><dd>6 de novembro (bate-volta)</dd>
+      <dt>Encontro</dt><dd>7h, na sede da AAPIBR (R. Júlio Prestes, 1-58, Centro)</dd>
+      <dt>Saída</dt><dd>7h30, com retorno às 16h30</dd>
+      <dt>Valores</dt><dd>R$ 250 (acima de 10 anos)<br>R$ 220 (5 a 9 anos)<br>R$ 120 (1 a 5 anos, no colo)</dd>
+    </dl>
+  </div>
+
+  <p class="capitular">A próxima excursão da Associação já tem data marcada. No dia 6 de novembro, o grupo segue para o Termas Pacu, em Mineiros do Tietê, em um passeio de bate-volta pensado para reunir lazer, convivência e um dia diferente fora da rotina.</p>
+  <p>O encontro será às 7h, na sede da AAPIBR, localizada na R. Júlio Prestes, 1-58, Centro, Bauru. A saída está prevista para 7h30, com retorno às 16h30.</p>
+  <p>A excursão também é uma oportunidade para aproveitar o passeio em família. Os valores são de R$ 250,00 para pessoas acima de 10 anos, R$ 220,00 para crianças de 5 a 9 anos e R$ 120,00 para crianças de 1 a 5 anos. Para esta última faixa etária, o valor considera que a criança viajará no colo durante o trajeto de ônibus.</p>
+  <p>Os valores informados são para pagamento em dinheiro. Outras formas de pagamento podem ser consultadas diretamente com a Associação.</p>
+  <p>Além do destino, as excursões promovidas pela AAPIBR têm um papel importante na convivência entre os participantes. São momentos para viajar em grupo, encontrar amigos, conhecer novos lugares e compartilhar experiências.</p>
+  <p>Quem deseja participar deve fazer a reserva com antecedência e buscar todas as orientações necessárias antes da viagem.</p>
+  <div class="botoes">
+    <a class="botao" href="https://wa.me/551432336437">WhatsApp</a>
+    <a class="botao tel" href="tel:+551432336437">Ligar (14) 3233-6437</a>
+  </div>
+</article>
+
+<nav class="sumario" id="sumario">
+  <h2>Nesta edição</h2>
+  <ol>
+    <li><a href="#presidente"><span>Palavra</span>AAPIBR conclui parcelamento com a Receita Federal</a></li>
+    <li><a href="#lumina"><span>Saúde</span>Parcerias ampliam as opções de cuidado</a></li>
+    <li><a href="#semana"><span>Atividades</span>O que acontece durante a semana na Associação</a></li>
+    <li><a href="#digital"><span>Cursos</span>Inclusão Digital 40+</a></li>
+    <li><a href="#pilates"><span>Movimento</span>Pilates, dança e funcional</a></li>
+    <li><a href="#receita"><span>Receita</span>Salada de frutas com aveia</a></li>
+    <li><a href="#sorteio"><span>Sorteio</span>Ganhadoras da cesta básica</a></li>
+    <li><a href="#pagamentos"><span>Serviço</span>Datas de pagamento do INSS</a></li>
+    <li><a href="#beneficios"><span>Benefícios</span>Convênios e telefones</a></li>
+  </ol>
+</nav>
+
+<!-- PALAVRA DA PRESIDENTE -->
+<article id="presidente" class="presidente">
+  <span class="retranca">Palavra da Presidente</span>
+  <div class="assinatura">
+    <img src="img/presidente.jpg" alt="Valquíria P. Valério" width="708" height="786">
+    <div><div class="nome">Valquíria P. Valério</div><div class="cargo">Presidente da AAPIBR</div></div>
+  </div>
+  <p class="capitular">O mês de setembro representou um momento muito particular para a nossa Associação dos Aposentados de Bauru. Depois de um acordo de 60 meses de pagamentos, concluímos o parcelamento que mantínhamos junto à Receita Federal.</p>
+  <p>Foram cinco anos cumprindo mensalmente esse compromisso, que já existia quando assumimos a gestão da AAPIBR. O acordo foi assinado em setembro de 2021, com a assessoria jurídica do escritório De Toledo Moreira Advocacia, por meio do advogado, Dr. Marcos Fernando Alves Moreira, e chegar ao pagamento da última parcela representa o encerramento de uma etapa longa e muito importante para todos nós.</p>
+  <p><strong>Este processo de ajuste das contas só foi possível com o suporte e o trabalho da Osvane Maria Ferreira e da Marina Miwa Nomoto, que trabalharam junto comigo no levantamento fiscal e financeiro das pendências da associação.</strong></p>
+  <p>Quem acompanhou esse período sabe que foi preciso organização, responsabilidade e persistência para manter esse compromisso ao lado de todas as demais necessidades da AAPIBR.</p>
+  <p>Durante esses anos, seguimos trabalhando para manter nossos atendimentos, atividades, cursos, bailes, excursões e serviços. Cada obrigação cumprida exigiu planejamento e cuidado com aquilo que pertence aos nossos associados. Por isso, este é um momento que merece ser compartilhado.</p>
+  <p>Encerrar esse parcelamento nos lembra da importância de administrar a Associação dos Aposentados de Bauru com responsabilidade, transparência e compromisso com o futuro.</p>
+  <p>Agradeço a todos que estiveram conosco ao longo dessa trajetória, aos colaboradores, parceiros, associados e a cada pessoa que confia no nosso trabalho.</p>
+  <p>Seguimos em frente, com muito trabalho pela Associação e pelas pessoas que fazem parte dela.</p>
+  <p class="fecho">Com carinho, um grande abraço a todos.<br>Valquíria P. Valério, Presidente da AAPIBR</p>
+</article>
+
+<!-- SAÚDE -->
+<article id="lumina">
+  <span class="retranca">Saúde</span>
+  <h2 class="titulo">Parcerias ampliam as opções de cuidado em saúde oferecidas aos associados</h2>
+  <figure>
+    <img src="img/pelvica.jpg" alt="Mãos de uma pessoa apoiadas sobre uma bola de pilates" loading="lazy" width="1200" height="1121">
+    <figcaption>Foto: Magnific</figcaption>
+  </figure>
+  <p class="capitular">Além das atividades realizadas na sede, a Associação mantém benefícios que ajudam os associados a acessar diferentes serviços.</p>
+  <p>Uma das parcerias disponíveis é com a <strong>Lumina Fisioterapia e Bem-Estar, onde a fisioterapeuta Dra. Lígia Freitas, CREFITO 427990-F</strong>, atua com Fisioterapia Pélvica Feminina e Masculina, tratamento para dores crônicas, reabilitação funcional e Pilates clínico.</p>
+  <p>Associados da entidade têm condições específicas para alguns atendimentos. A avaliação em Fisioterapia Pélvica, com valor regular de R$ 180,00, é oferecida aos associados por R$ 120,00. Já a sessão de Fisioterapia Pélvica, normalmente no valor de R$ 160,00, fica por R$ 80,00 para quem comprovar vínculo com a Associação.</p>
+  <div class="anote">
+    <h3>Preço para associados</h3>
+    <dl>
+      <dt>Avaliação</dt><dd>R$ 120 <small>(valor regular R$ 180)</small></dd>
+      <dt>Sessão</dt><dd>R$ 80 <small>(valor regular R$ 160)</small></dd>
+      <dt>Endereço</dt><dd>Rua Maria José, 12-31, Vila Altinópolis</dd>
+    </dl>
+  </div>
+  <p>A fisioterapia pélvica pode ser indicada em diferentes situações relacionadas a questões urinárias, pélvicas, funcionais e sexuais. A necessidade e a indicação do acompanhamento, porém, dependem sempre de avaliação profissional.</p>
+  <p>A Lumina está localizada na Rua Maria José, 12-31, Vila Altinópolis. O telefone para contato é (14) 93500-8303.</p>
+  <p>A Associação também mantém outras atividades e atendimentos, por isso os associados podem procurar a Secretaria para conhecer os benefícios disponíveis e verificar as condições de cada serviço.</p>
+  <a class="botao tel" href="tel:+5514935008303">Ligar para a Lumina (14) 93500-8303</a>
+</article>
+
+<!-- SEMANA -->
+<article id="semana">
+  <span class="retranca">Atividades</span>
+  <h2 class="titulo">Da atividade física ao aprendizado: saiba o que acontece durante a semana na Associação dos Aposentados</h2>
+  <div class="galeria">
+    <img class="larga" src="img/semana3.jpg" alt="Turma de dança da AAPIBR posa para foto com o professor" loading="lazy">
+    <img src="img/semana1.jpg" alt="Alunas comemoram ao final da aula de pilates" loading="lazy">
+    <img src="img/semana2.jpg" alt="Selfie de alunas na sala de atividades" loading="lazy">
+    <img src="img/semana4.jpg" alt="Alunos na sala de informática" loading="lazy">
+    <img src="img/semana5.jpg" alt="Aluno usa o computador durante a aula" loading="lazy">
+  </div>
+  <p class="so-tela" style="font-family:var(--sans);font-size:.62rem;color:var(--cinza);margin-top:-.7rem">Fotos: Divulgação AAPIBR</p>
+  <p class="capitular">A Associação mantém uma programação que vai muito além dos eventos e excursões. Ao longo da semana, diferentes atividades oferecem oportunidades de aprender, cuidar da saúde, movimentar o corpo e conviver com outras pessoas.</p>
+  <p>Entre os cursos está o Inglês, ministrado pela professora Evellyn. As aulas são uma oportunidade para entrar em contato com outro idioma e continuar desenvolvendo novas habilidades em qualquer fase da vida.</p>
+  <p>Outra opção é a Inclusão Digital 40+, ministrado pela professora Marglete, que trabalha conteúdos de informática, smartphone e inteligência artificial. A proposta é aproximar os participantes das ferramentas digitais que já fazem parte de atividades cotidianas, como comunicação, acesso a informações e utilização de aplicativos.</p>
+  <p>Quem procura movimento também encontra diferentes modalidades. A programação inclui Pilates Solo, Pilates Dance, Pilates Fitness Dance e Treinamento Funcional, cada uma com sua dinâmica e proposta.</p>
+  <p>O Pilates Fitness Dance, com o professor Marcelo, acontece às terças e quintas-feiras, das 18h30 às 19h30. Já o Treinamento Funcional, conduzido pela professora Marília, tem atividades às segundas e quartas-feiras, às 17h, e às sextas-feiras, às 8h.</p>
+  <p>Além dos cursos e exercícios, a rotina da AAPIBR inclui serviços, atendimentos, benefícios, bailes e excursões, formando uma programação que atende diferentes interesses.</p>
+  <p>A orientação para quem deseja conhecer alguma dessas opções é procurar a Secretaria. Assim, é possível conferir vagas, horários e condições atualizadas para cada atividade.</p>
+  <a class="botao" href="https://wa.me/551432336437">Informações pelo WhatsApp (14) 3233-6437</a>
+</article>
+
+<aside class="anuncio">
+  <div class="selo">Recado da AAPIBR</div>
+  <a href="https://wa.me/551432336437"><img src="img/anuncio-whatsapp.jpg" alt="Precisa pedir 2ª via de boleto ou enviar comprovante de pagamento? WhatsApp (14) 3233-6437" loading="lazy"></a>
+</aside>
+
+<!-- INCLUSÃO DIGITAL -->
+<article id="digital">
+  <span class="retranca">Cursos</span>
+  <h2 class="titulo">Inclusão Digital 40+: tecnologia com orientação e espaço para aprender no próprio ritmo</h2>
+  <figure>
+    <img src="img/digital.jpg" alt="Aluna usa o computador durante aula de inclusão digital" loading="lazy" width="591" height="1262" style="max-height:70vh;width:auto;margin:0 auto">
+    <figcaption>Foto: Divulgação AAPIBR</figcaption>
+  </figure>
+  <p class="capitular">Celular, computador e ferramentas digitais estão cada vez mais presentes nas tarefas do dia a dia. Conversar com familiares, acessar informações, utilizar aplicativos e realizar diferentes serviços são apenas alguns exemplos.</p>
+  <p>É nesse contexto que a Associação oferece o curso de Inclusão Digital 40+, com conteúdos de Informática, Smartphone e Inteligência Artificial.</p>
+  <p>As aulas criam um espaço para aprender com orientação e praticar recursos que muitas vezes geram dúvidas quando utilizados sem acompanhamento.</p>
+  <p>No smartphone, por exemplo, o aprendizado pode ajudar o participante a compreender melhor configurações e funções presentes no aparelho. A informática amplia esse contato para o computador, enquanto o conteúdo de inteligência artificial aproxima os alunos de uma tecnologia que passou a fazer parte de diferentes áreas da vida cotidiana.</p>
+  <p>A inclusão digital também tem relação direta com autonomia. Quanto maior a familiaridade com essas ferramentas, maiores são as possibilidades de utilizá-las com segurança e independência.</p>
+  <p>O curso também reforça uma ideia importante: aprender tecnologia não depende de idade. Cada pessoa pode desenvolver suas habilidades gradualmente, respeitando seu próprio ritmo.</p>
+  <div class="anote">
+    <h3>Investimento mensal</h3>
+    <dl><dt>Sócios</dt><dd>R$ 70,00</dd><dt>Não sócios</dt><dd>R$ 115,00</dd></dl>
+  </div>
+  <p>Quem deseja conhecer as turmas ou saber mais sobre as aulas pode entrar em contato com a Associação pelo telefone (14) 3233-6437.</p>
+  <a class="botao tel" href="tel:+551432336437">Ligar (14) 3233-6437</a>
+</article>
+
+<!-- PILATES -->
+<article id="pilates">
+  <span class="retranca">Movimento</span>
+  <h2 class="titulo">Pilates, dança e funcional oferecem diferentes maneiras de manter o corpo em movimento</h2>
+  <figure>
+    <img src="img/pilates.jpg" alt="Turma de pilates dance com arcos coloridos" loading="lazy" width="1196" height="555">
+    <figcaption>Foto: Marcelo Ribamar</figcaption>
+  </figure>
+  <p class="capitular">Manter uma rotina de atividade física pode fazer parte dos cuidados com a qualidade de vida. Na Associação, os participantes encontram diferentes modalidades para incluir o movimento na semana.</p>
+  <p>O Pilates Solo trabalha exercícios realizados com orientação e utiliza o próprio corpo como parte da prática. O valor é de R$ 60,00 para sócios e R$ 115,00 para não sócios.</p>
+  <p>Outra modalidade disponível é o Pilates Dance, que incorpora ritmo e movimento à atividade. Os valores também são de R$ 60,00 para sócios e R$ 115,00 para não sócios.</p>
+  <p>Para quem procura uma atividade mais dinâmica, há ainda o Pilates Fitness Dance, conduzido pelo professor Marcelo. As aulas são realizadas às terças e quintas-feiras, das 18h30 às 19h30. O investimento é de R$ 65,00 para sócios e R$ 115,00 para não sócios.</p>
+  <p>A programação também conta com o Treinamento Funcional, ministrado pela professora Marília. As aulas são realizadas às segundas e quartas-feiras, às 17h, e às sextas-feiras, às 8h.</p>
+  <table>
+    <caption>Resumo das modalidades</caption>
+    <thead><tr><th>Modalidade</th><th>Sócio</th><th>Não sócio</th></tr></thead>
+    <tbody>
+      <tr><td>Pilates Solo</td><td>R$ 60</td><td>R$ 115</td></tr>
+      <tr><td>Pilates Dance</td><td>R$ 60</td><td>R$ 115</td></tr>
+      <tr><td>Pilates Fitness Dance<br><small>ter. e qui., 18h30</small></td><td>R$ 65</td><td>R$ 115</td></tr>
+      <tr><td>Treinamento Funcional<br><small>seg. e qua. 17h, sex. 8h</small></td><td colspan="2">consulte a Secretaria</td></tr>
+    </tbody>
+  </table>
+  <p>Além do exercício, participar de uma turma cria oportunidades de convivência, compromisso com uma rotina e contato com outras pessoas.</p>
+  <p>Quem tiver interesse em alguma das modalidades pode procurar a Secretaria para conhecer as turmas, conferir a disponibilidade de vagas e receber orientações antes de começar.</p>
+  <a class="botao" href="https://wa.me/551432336437">Informações pelo WhatsApp (14) 3233-6437</a>
+</article>
+
+<aside class="anuncio">
+  <div class="selo">Excursão AAPIBR</div>
+  <a href="https://wa.me/551432336437"><img src="img/anuncio-termas.jpg" alt="Quer passear sem precisar passar a noite fora? Termas Pacu, 6 de novembro. Informações e reservas (14) 3233-6437" loading="lazy"></a>
+</aside>
+
+<!-- RECEITA -->
+<article id="receita" class="receita">
+  <span class="retranca">Receitas da AAPIBR</span>
+  <h2 class="titulo">Salada de frutas com aveia</h2>
+  <p class="linha-fina">Com a chegada dos dias mais quentes, uma opção simples para o lanche é combinar diferentes frutas em uma preparação fácil de fazer.</p>
+  <h3>Ingredientes</h3>
+  <ul>
+    <li>1 banana</li>
+    <li>1 maçã</li>
+    <li>1 fatia de mamão</li>
+    <li>1 laranja</li>
+    <li>1 colher de sopa de aveia</li>
+    <li>Outras frutas de sua preferência</li>
+  </ul>
+  <h3>Modo de preparo</h3>
+  <p>Lave e higienize as frutas adequadamente. Corte a banana, a maçã e o mamão em pequenos pedaços e coloque tudo em uma tigela.</p>
+  <p>Esprema a laranja sobre as frutas e misture delicadamente. Finalize com a aveia.</p>
+  <p>A receita pode ser adaptada de acordo com as frutas disponíveis em casa e com as preferências de cada pessoa.</p>
+</article>
+
+<!-- SORTEIO -->
+<article id="sorteio" class="sorteio">
+  <span class="retranca">Sorteio da cesta básica</span>
+  <h2 class="titulo">Conheça as ganhadoras deste bimestre</h2>
+  <div class="fotos">
+    <figure><img src="img/sorteio1.jpg" alt="Ganhadora do sorteio com a cesta básica" loading="lazy"></figure>
+    <figure><img src="img/sorteio2.jpg" alt="Ganhadora do sorteio com a cesta básica" loading="lazy"></figure>
+  </div>
+  <p>A cada dois meses, a AAPIBR faz sorteio de uma cesta básica entre os associados. Desta vez, os ganhadores foram:</p>
+  <p class="ganhadores">Rita de Cassia Franco Nicolini<br>Laila Amelia Parazato Quaggio</p>
+  <p>Para participar do sorteio é fácil: a cada mensalidade paga na sede da Associação ou, na apresentação do recibo do banco na secretaria, o associado recebe um cupom que deve ser preenchido e depositado na urna azul, que fica à disposição na entrada da Associação dos Aposentados de Bauru.</p>
+</article>
+
+<!-- PAGAMENTOS -->
+<article id="pagamentos">
+  <span class="retranca">Serviço</span>
+  <h2 class="titulo">Agenda de pagamentos da aposentadoria em outubro e novembro de 2026</h2>
+  <p class="so-tela">Toque no último número do seu cartão de benefício (sem contar o dígito depois do traço) para ver suas datas.</p>
+  <div class="consulta so-tela" role="group" aria-label="Final do benefício">
+    <button type="button">1</button><button type="button">2</button><button type="button">3</button><button type="button">4</button><button type="button">5</button>
+    <button type="button">6</button><button type="button">7</button><button type="button">8</button><button type="button">9</button><button type="button">0</button>
+  </div>
+  <div class="resultado so-tela" id="resultado" aria-live="polite">Escolha um número acima.</div>
+
+  <table id="t-acima">
+    <caption>Benefício acima de 1 salário mínimo</caption>
+    <thead><tr><th>Final</th><th>Out/2026</th><th>Nov/2026</th></tr></thead>
+    <tbody>
+      <tr><td>1 e 6</td><td>03/nov</td><td>01/dez</td></tr>
+      <tr><td>2 e 7</td><td>04/nov</td><td>02/dez</td></tr>
+      <tr><td>3 e 8</td><td>05/nov</td><td>03/dez</td></tr>
+      <tr><td>4 e 9</td><td>06/nov</td><td>04/dez</td></tr>
+      <tr><td>5 e 0</td><td>09/nov</td><td>07/dez</td></tr>
+    </tbody>
+  </table>
+  <table id="t-ate">
+    <caption>Benefício de até 1 salário mínimo</caption>
+    <thead><tr><th>Final</th><th>Out/2026</th><th>Nov/2026</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>26/out</td><td>24/nov</td></tr>
+      <tr><td>2</td><td>27/out</td><td>25/nov</td></tr>
+      <tr><td>3</td><td>28/out</td><td>26/nov</td></tr>
+      <tr><td>4</td><td>29/out</td><td>27/nov</td></tr>
+      <tr><td>5</td><td>30/out</td><td>30/nov</td></tr>
+      <tr><td>6</td><td>03/nov</td><td>01/dez</td></tr>
+      <tr><td>7</td><td>04/nov</td><td>02/dez</td></tr>
+      <tr><td>8</td><td>05/nov</td><td>03/dez</td></tr>
+      <tr><td>9</td><td>06/nov</td><td>04/dez</td></tr>
+      <tr><td>0</td><td>09/nov</td><td>07/dez</td></tr>
+    </tbody>
+  </table>
+</article>
+
+<!-- BENEFÍCIOS -->
+<section class="bloco" id="beneficios">
+  <span class="retranca">Benefícios da AAPIBR</span>
+  <h2 class="titulo">O que o associado encontra na sede e nos convênios</h2>
+
+  <details open>
+    <summary>Atendimento médico na sede</summary>
+    <div class="det"><p>Clínica Geral e Cardiologista: Dr. Marcelo Bressan, às quintas-feiras, a cada 15 dias, a partir das 8h.</p>
+    <a class="botao tel" href="tel:+551432336437">Agendar (14) 3233-6437</a></div>
+  </details>
+
+  <details>
+    <summary>Atendimento especializado na sede</summary>
+    <div class="det"><ul class="convenios">
+      <li><b>Acupuntura</b><a href="tel:+5514996021501">99602-1501</a></li>
+      <li><b>Drenagem Linfática</b><a href="tel:+5514997150668">99715-0668</a></li>
+      <li><b>Fisioterapia</b><a href="tel:+5514997415958">99741-5958</a><a href="tel:+5514997595309">99759-5309</a></li>
+      <li><b>Limpeza de pele</b><a href="tel:+5514997150668">99715-0668</a></li>
+      <li><b>Massagem relaxante</b><a href="tel:+5514997150668">99715-0668</a></li>
+      <li><b>Nutricionistas</b><a href="tel:+5514996021501">99602-1501</a></li>
+      <li><b>Podologia</b><a href="tel:+551432336437">3233-6437</a></li>
+    </ul></div>
+  </details>
+
+  <details>
+    <summary>Cursos e salão de beleza</summary>
+    <div class="det">
+      <p><strong>Cursos:</strong> aulas de pilates, treinamento funcional, inglês, inclusão digital 40+, pilates dance e zumba. Inscrições: (14) 3233-6437.</p>
+      <p><strong>Salão de beleza:</strong> cabeleireira unissex, manicure e pedicure. Horário: das 8h às 17h (segunda a sexta-feira). Agendamento pelo fone (14) 3233-6437.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Convênios com preços reduzidos (50)</summary>
+    <div class="det">
+      <input class="busca so-tela" id="busca" type="search" placeholder="Procurar: dentista, ótica, psicóloga..." aria-label="Procurar convênio">
+      <ul class="convenios" id="lista-convenios">
+        <li><b>A Medicinal</b><a href="tel:+551431041321">3104-1321</a><a href="tel:+551432264757">3226-4757</a></li>
+        <li><b>Academia Guaraná - Bela Vista</b><a href="tel:+5514999022448">99902-2448</a></li>
+        <li><b>Academia Guaraná - Santa Luzia</b><a href="tel:+551432391012">3239-1012</a><a href="tel:+5514999026281">99902-6281</a></li>
+        <li><b>Acesso Saúde</b><a href="tel:+551432085559">3208-5559</a><a href="tel:+5514991565252">99156-5252</a></li>
+        <li><b>Avenida Foto e Vídeo</b><a href="tel:+551438799798">3879-9798</a></li>
+        <li><b>Cassio Andrade Massagem Terapêutica</b><a href="tel:+5514988262223">98826-2223</a><a href="tel:+5514997912223">99791-2223</a></li>
+        <li><b>CDA Medicinal</b><a href="tel:+551431021300">3102-1300</a></li>
+        <li><b>Centro Médico Azarias</b><a href="tel:+551432242323">3224-2323</a></li>
+        <li><b>Cirurgiã dentista Marta Liporacci</b><a href="tel:+551430164762">3016-4762</a><a href="tel:+5514996044654">99604-4654</a></li>
+        <li><b>Clínica Cidade</b><a href="tel:+551421093970">2109-3970</a><a href="tel:+5514991783191">99178-3191</a></li>
+        <li><b>Clínica Dermatológica</b><a href="tel:+551432231144">3223-1144</a></li>
+        <li><b>Clínica do Pet</b><a href="tel:+5514996463315">99646-3315</a></li>
+        <li><b>Clínica Med Nuclear de Bauru Cintilograf</b><a href="tel:+551433665500">3366-5500</a></li>
+        <li><b>Clínica Salute Dr Mirian Tobias</b><a href="tel:+551432066330">3206-6330</a></li>
+        <li><b>Clínica Terra</b><a href="tel:+551438799005">3879-9005</a><a href="tel:+551438799006">3879-9006</a></li>
+        <li><b>Clisound Fonoaudiologia</b><a href="tel:+551432344142">3234-4142</a></li>
+        <li><b>Denteliê Odontologia</b><a href="tel:+551440097777">4009-7777</a><a href="tel:+5514981205859">98120-5859</a></li>
+        <li><b>Dentista Luiz Tagliani</b><a href="tel:+551430168285">3016-8285</a><a href="tel:+5514988245970">98824-5970</a></li>
+        <li><b>Dra Maria Moura Fitoterapeuta</b><a href="tel:+551432327090">3232-7090</a><a href="tel:+5514997547090">99754-7090</a></li>
+        <li><b>Duke Centro Médico Dr Agnaldo Miranda</b><a href="tel:+551432437609">3243-7609</a></li>
+        <li><b>Escola de Inglês Wizard</b><a href="tel:+551432341005">3234-1005</a><a href="tel:+551432341682">3234-1682</a></li>
+        <li><b>Espaço Atividade Fisio Aquática</b><a href="tel:+551430104398">3010-4398</a><a href="tel:+5514998114469">99811-4469</a></li>
+        <li><b>Essencial Aparelhos Auditivos</b><a href="tel:+5514998931825">99893-1825</a><a href="tel:+5514991093988">99109-3988</a></li>
+        <li><b>Fisioterapeuta Domiciliar Fatima Arruda</b><a href="tel:+5514991376562">99137-6562</a></li>
+        <li><b>Ginecologista Dr Adriana Maia</b><a href="tel:+551432277103">3227-7103</a></li>
+        <li><b>Grupo Binaural Aparelhos Auditivos</b><a href="tel:+551432232621">3223-2621</a></li>
+        <li><b>Instituto de Olhos</b><a href="tel:+551432345237">3234-5237</a></li>
+        <li><b>Magistral Pharma</b><a href="tel:+551432125051">3212-5051</a><a href="tel:+5514998179346">99817-9346</a></li>
+        <li><b>Mirian Belancieri Aula de Teclado</b><a href="tel:+5514981302271">98130-2271</a></li>
+        <li><b>Nucleon Medicina Nuclear</b><a href="tel:+551432450373">3245-0373</a><a href="tel:+5514998703003">99870-3003</a></li>
+        <li><b>Odontoclinic</b><a href="tel:+551432457624">3245-7624</a><a href="tel:+5514981223097">98122-3097</a></li>
+        <li><b>Oftalmologista Renato Silva</b><a href="tel:+551432237730">3223-7730</a></li>
+        <li><b>Optica Vitoria</b><a href="tel:+5514998395352">99839-5352</a></li>
+        <li><b>Ótica Diniz</b><a href="tel:+551432080817">3208-0817</a></li>
+        <li><b>Ótica Life</b><a href="tel:+5514988327621">98832-7621</a></li>
+        <li><b>Pharmacia Specífica</b><a href="tel:+551431043355">3104-3355</a></li>
+        <li><b>Psicóloga Deiza Franco</b><a href="tel:+5514998344292">99834-4292</a></li>
+        <li><b>Psicóloga Elizabete Kuruzawa</b><a href="tel:+5514997121866">99712-1866</a></li>
+        <li><b>Psicóloga Nancy Irie</b><a href="tel:+5514998345027">99834-5027</a></li>
+        <li><b>Psicóloga Rita de Cassia</b><a href="tel:+5514991261553">99126-1553</a></li>
+        <li><b>Radiologia 3D</b><a href="tel:+551432231243">3223-1243</a><a href="tel:+551432451245">3245-1245</a></li>
+        <li><b>Sabor de Família Congelados</b><a href="tel:+5514998080019">99808-0019</a></li>
+        <li><b>Salutar Laboratório</b><a href="tel:+551432431999">3243-1999</a><a href="tel:+5514981108846">98110-8846</a></li>
+        <li><b>Santiago Laboratório</b><a href="tel:+551432270353">3227-0353</a></li>
+        <li><b>Santo Remédio</b><a href="tel:+551432334811">3233-4811</a></li>
+        <li><b>Síntese Clínica Medica</b><a href="tel:+551432064556">3206-4556</a><a href="tel:+551432064557">3206-4557</a></li>
+        <li><b>Tecnolab Laboratório</b><a href="tel:+551438790802">3879-0802</a></li>
+        <li><b>Tosi Instituto Oftalmológico</b><a href="tel:+551432242115">3224-2115</a></li>
+        <li><b>Viveiros e Graves Odontologia</b><a href="tel:+551432278441">3227-8441</a><a href="tel:+5514991020772">99102-0772</a></li>
+        <li><b>Wellbe Pharma</b><a href="tel:+5514998037926">99803-7926</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<aside class="anuncio">
+  <div class="selo">AAPIBR na internet</div>
+  <p style="font-size:.92rem">Quer ficar por dentro das novidades da Associação dos Aposentados de Bauru? Siga a página no Facebook e o perfil no Instagram. Curta, comente e compartilhe as publicações.</p>
+  <div class="botoes">
+    <a class="botao tel" href="https://www.instagram.com/aapibr/">Instagram @aapibr</a>
+    <a class="botao tel" href="https://www.facebook.com/AAPIBR">Facebook</a>
+  </div>
+</aside>
+
+<aside class="anuncio">
+  <div class="selo">Publicidade</div>
+  <a href="https://wa.me/5514981619222"><img src="img/anuncie.jpg" alt="Anuncie no jornal Aposentado em Notícia. Fale com Thiago pelo WhatsApp (14) 98161-9222" loading="lazy"></a>
+</aside>
+
+<aside class="anuncio">
+  <div class="selo">Associe-se</div>
+  <img src="img/seja-socio.jpg" alt="Seja sócio(a) da Associação dos Aposentados de Bauru" loading="lazy">
+  <a class="botao" href="https://wa.me/551432336437">Quero ser sócio(a)</a>
+</aside>
+
+</div>
+<footer class="expediente">
+  <img src="img/logo.jpg" alt="AAPIBR">
+  <p><strong>Aposentado em Notícia</strong>: órgão informativo oficial da Associação dos Aposentados, Pensionistas e Idosos de Bauru e Região. Distribuição gratuita. Ano XXIX, n. 214, outubro e novembro de 2026.</p>
+  <p>Fundada em 19/08/1988, declarada de Utilidade Pública Municipal em 24/07/1996, de Utilidade Pública Estadual em 04/11/2004 e de Utilidade Pública Federal em 24/11/2008.</p>
+  <p>Jornalista responsável: Thiago Brandão (MTB 42.456). Redação: Arthur Caires (estagiário de jornalismo). Diagramação e edição: Ingrediente Comunicação.</p>
+  <p>Administração: Rua Júlio Prestes, 1-58, CEP 17010-050, Bauru, SP. Fone/Fax: (14) 3233-6437. CNPJ: 59.992.644/0001-56. aapibr.blogspot.com</p>
+  <p><strong>Diretoria:</strong> Valquiria Pinheiro Valerio, presidente; Magda Regina Glad, vice-presidente; Maria Alice Masseri Mariano, tesoureira; Maria Elisabete Masiero de Almeida Prado, secretária; Marli de Lourdes dos Passos Macieirinha, suplente tesoureira; Elza Marina Temponi, suplente secretária. <strong>Conselho Fiscal:</strong> Marcos Fernando Alves Moreira, presidente; Armando Roberto Alessi da Costa, secretário; Adercio Damaceno e Souza, vogal; Vera Lucia Hungaro Garcia, 1ª suplente; Sheila Monteiro Assencio Damaceno, 2ª suplente; Luiza Aceituno Gomes da Costa, 3ª suplente.</p>
+  <a class="topo" href="#topo">Voltar ao início ↑</a>
+  <a class="topo" href="../">Todas as edições</a>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  var html=document.documentElement, k='aen-fonte';
+  var t=parseInt(localStorage.getItem(k)||'19',10);
+  function aplica(){html.style.fontSize=t+'px';try{localStorage.setItem(k,t)}catch(e){}}
+  aplica();
+  document.getElementById('maior').onclick=function(){if(t<28){t+=2;aplica()}};
+  document.getElementById('menor').onclick=function(){if(t>15){t-=2;aplica()}};
+
+  var acima={'1':['03/nov','01/dez'],'6':['03/nov','01/dez'],'2':['04/nov','02/dez'],'7':['04/nov','02/dez'],'3':['05/nov','03/dez'],'8':['05/nov','03/dez'],'4':['06/nov','04/dez'],'9':['06/nov','04/dez'],'5':['09/nov','07/dez'],'0':['09/nov','07/dez']};
+  var ate={'1':['26/out','24/nov'],'2':['27/out','25/nov'],'3':['28/out','26/nov'],'4':['29/out','27/nov'],'5':['30/out','30/nov'],'6':['03/nov','01/dez'],'7':['04/nov','02/dez'],'8':['05/nov','03/dez'],'9':['06/nov','04/dez'],'0':['09/nov','07/dez']};
+  var bs=document.querySelectorAll('.consulta button'), r=document.getElementById('resultado');
+  bs.forEach(function(b){b.onclick=function(){
+    bs.forEach(function(x){x.setAttribute('aria-pressed','false')}); b.setAttribute('aria-pressed','true');
+    var n=b.textContent, a=acima[n], m=ate[n];
+    r.innerHTML='<strong>Final '+n+'</strong><br>Até 1 salário mínimo: '+m[0]+' e '+m[1]+'<br>Acima de 1 salário mínimo: '+a[0]+' e '+a[1];
+  }});
+
+  var busca=document.getElementById('busca'), itens=document.querySelectorAll('#lista-convenios li');
+  function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()}
+  busca.oninput=function(){var q=norm(busca.value);itens.forEach(function(li){li.style.display=norm(li.textContent).indexOf(q)>-1?'':'none'})};
+})();
+</script>
+</body>
+</html>
